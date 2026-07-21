@@ -1,0 +1,112 @@
+@charset "utf-8";
+
+body {
+  font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+}
+
+.top{text-align: center;}
+
+body{line: height 1.5em;}
+
+.komoji{font-size:70%;}
+
+.maru1{color:#FF8C9B;}
+.maru2{color:#FAC31E;}
+.maru3{color:#64C8F0;}
+.maru4{color:#DCFF50;}
+.maru5{color:#5A5FAA;}
+.maru6{color:#A58CDC;}
+.maru7{color:#6EB487;}
+.maru8{color:#8728E1;}
+.maru9{color:#C34196;}
+.maru10{color:#F5EB28;}
+
+.indent {padding-left: 1em;}
+
+.migiue{text-align: center;}
+
+.indentookime {padding-left: 3em;}
+
+.saigonoyatu{color:#cecece}
+
+.botan {
+  display: inline-block;
+  background-color: #8C4664;
+  color: #ffffff;
+  padding: 15px 30px; 
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 100px;
+}
+
+.botan2 {
+  display: inline-block;
+  background-color: #468c6e;
+  color: #ffffff;
+  padding: 15px 30px; 
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 10px;
+}
+  
+img {
+  max-width: 100%; 
+  height: auto; 
+}
+
+
+
+
+/*以下レイアウトのやつだから混ぜないよう気をつけて */
+
+
+
+.master-container {
+  display: flex;
+  height: 100vh; 
+}
+
+.sidebar {
+  width: 170px; 
+  min-width: 150px; 
+  max-width: 500px;
+  background-color: #fff9fb; 
+  padding: 20px;
+  box-sizing: border-box;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.resizer {
+  width: 8px; 
+  background-color: #d6d4d4;
+  cursor: col-resize;
+}
+
+.flex-container {
+  display: flex; 
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.left-content {
+  width: 300px; 
+  flex-shrink: 0;
+}
+
+.right-content {
+ flex-grow: 1; 
+  min-width: 0;
+}
+
+.right-body-wrapper {
+  flex: 1;
+  padding: 20px 40px;
+  box-sizing: border-box;
+  height: 100vh; 
+  overflow-y: auto;
+  background-image: url("無題301_20260718130904.JPG");
+    background-size: 300px auto;
+    background-repeat: repeat;
+    background-attachment: local;
+}
